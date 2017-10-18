@@ -6,4 +6,8 @@ This is the class that is used to encapsulate the data that is to be sent to the
 ## PicturePreview
 This is the exposed class for the library. it will take the required params from the user and start() will initiate the library. the prams this will take are as follows-
 * Context (Mandatory) - the context of your activity to start the activity inside the library.
-* ArrayList of AdapterDataPojo (Namdatory) - this ArrayList has the data of the picture to be shown.
+* ArrayList of AdapterDataPojo (Mandatory) - this ArrayList has the data of the picture to be shown.
+* Title of the Activity (Optional) - the title for the activity which will show the pictures.
+* Action bar Color (Optional) - the action bar color for the activity which will show the pictures.
+## start()
+This is the method that will initiate the android library. call this method after initializing the PicturePreview class.
